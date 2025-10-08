@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Productivity Prediction Using ML</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            height: 100%;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            background-color: black;
+            padding: 10px 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav span {
+            color: white;
+            font-size: 18px;
+            flex: 1 1 100%;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        nav div {
+            flex: 1 1 100%;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            font-size: 16px;
+            background-color: #00bfff;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover { background-color: #00a1d4; }
+
+        .hero {
+            background-image: url('home.png');
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-text {
+            background-color: rgba(255,255,255,0.7);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 90%;
+        }
+
+        .hero-text h1 {
+            color: black;
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        .hero-text p {
+            color: black;
+            font-size: 1rem;
+            margin-top: 10px;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 768px) {
+            .hero-text h1 { font-size: 2rem; }
+            .hero-text p { font-size: 0.95rem; }
+        }
+
+        @media (max-width: 480px) {
+            nav span { font-size: 16px; }
+            nav a { font-size: 14px; padding: 6px 10px; }
+            .hero-text h1 { font-size: 1.5rem; }
+            .hero-text p { font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <span>Employee Productivity Prediction Using ML</span>
+    <div>
+        <a href="./about">About</a>
+        <a href="./predict">Predict</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <div class="hero-text">
+        <h1>PERFORMANCE</h1>
+        <p>
+            Any business's success depends on its employees. Productivity at all levels compounds,
+            meaning higher productivity at lower levels leads to higher productivity at higher levels.
+            Hence, analyzing employee performance is essential for organizational growth.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
