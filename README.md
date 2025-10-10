@@ -12,7 +12,7 @@ Employee Performance Prediction is a project aimed at predicting the performance
 ## Installation
 To get started with the project, clone the repository and install the required dependencies:
 ```bash
-git clone https://github.com/vishalmaurya850/EmployeePerformancePrediction.git
+https://github.com/puvvuthota-kavyamrutha/employee-performance-prediction
 ```
 ```bash
 cd EmployeePerformancePrediction
@@ -37,15 +37,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 ## License
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
 
-## Contact
-For any questions or feedback, please reach out to
-```bash
-vishalmaurya850@example.com.
+
 ```
 
-## View Live Website
-
-```bash
-https://employeeperformanceprediction.onrender.com/
-```
 Feel free to adjust the sections and content based on the specifics of your project.
